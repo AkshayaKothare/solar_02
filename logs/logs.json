@@ -1,0 +1,356 @@
+[
+  {
+    "id": "4de41031-8863-42a5-a925-77e117695289",
+    "timestamp": "2025-09-16T19:59:41.899404",
+    "query": "what is Mammalian muscle spindle",
+    "decision": {
+      "timestamp": "2025-09-16T19:59:39.444207+00:00",
+      "query": "what is Mammalian muscle spindle",
+      "has_pdf": false,
+      "deterministic_choice": [
+        "web_search"
+      ],
+      "llm_rationale": "```json\n{\n  \"agents\": [\n    \"web_search\"\n  ],\n  \"rationale\": \"The user is asking a factual question about a biological structure, which can be answered by a web search. There is no indication of needing academic papers or a PDF upload.\"\n}\n```",
+      "final_choice": [
+        "web_search"
+      ]
+    },
+    "agents_called": [
+      {
+        "agent": "web_search",
+        "results": {
+          "results": [
+            {
+              "title": "Muscle spindle",
+              "snippet": "Muscle spindles are stretch receptors within the body of a skeletal muscle that primarily detect changes in the length of the muscle.",
+              "link": "https://en.wikipedia.org/wiki/Muscle_spindle"
+            },
+            {
+              "title": "Muscle Spindles",
+              "snippet": "Muscle spindles are small sensory organs with an elongated shape, involved in proprioception. Image 2: Mammalian muscle spindle showing typical position in a ...",
+              "link": "https://www.physio-pedia.com/Muscle_Spindles"
+            },
+            {
+              "title": "Mammalian facial muscles contain muscle spindles",
+              "snippet": "Muscle spindles are sensory receptors in skeletal muscle that provide information on muscle length and velocity of contraction. Previous studies ...",
+              "link": "https://pubmed.ncbi.nlm.nih.gov/36799659/"
+            },
+            {
+              "title": "Muscle Spindle - an overview",
+              "snippet": "Muscle spindles in mammalian skeletal muscle are stretch receptors which register changes in muscle length. Indications that muscle spindles in the EOMs of ...",
+              "link": "https://www.sciencedirect.com/topics/medicine-and-dentistry/muscle-spindle"
+            },
+            {
+              "title": "Mammalian muscle spindle: peripheral mechanisms",
+              "snippet": "The responses of sensory endings of the muscle spindle to stretch are produced by transduction in the sensory terminals and by impulse initiation in the ...",
+              "link": "https://pubmed.ncbi.nlm.nih.gov/2194221/"
+            }
+          ]
+        }
+      }
+    ],
+    "final_answer": "Synthesis failed: name 'get_llm_client' is not defined"
+  },
+  {
+    "id": "13995d42-647d-483a-84d1-7229c8c4e0dd",
+    "timestamp": "2025-09-16T20:00:14.076667",
+    "query": "what is Mammalian muscle spindle",
+    "decision": {
+      "timestamp": "2025-09-16T20:00:11.879912+00:00",
+      "query": "what is Mammalian muscle spindle",
+      "has_pdf": true,
+      "deterministic_choice": [
+        "pdf_rag"
+      ],
+      "llm_rationale": "```json\n{\n  \"agents\": [\n    \"pdf_rag\"\n  ],\n  \"rationale\": \"The user has uploaded a PDF and is asking a question that is likely to be answered by the content of the PDF. Therefore, the 'pdf_rag' agent is the most appropriate choice to retrieve information from the document.\"\n}\n```",
+      "final_choice": [
+        "pdf_rag"
+      ]
+    },
+    "agents_called": [
+      {
+        "agent": "pdf_rag",
+        "results": [
+          {
+            "score": 0.483350932598114,
+            "metadata": {
+              "doc_id": "somatosensory.pdf",
+              "chunk": "Muscle length Force feedback Length & velocity feedback Force (Golgi tendon organ) Spindles Gamma bias Length (secondary muscle-spindel afferents) Length error (primary muscle-spindel afferents) Velocity (primary muscle-spindel afferents) Muscle Inter- neurons Figure 3: Feedback loops for proprioceptive signals for the perception and control of limb move- ments. Arrows indicate excitatory connections; filled circles inhibitory connections. For more examples of how to use HTML and CSS for paper-based publishing, see css4.pub. few myofilaments and is non-contractile, but it does have one or more sensory endings applied to it. When the mus- cle is stretched, the central part of the intrafusal fiber is stretched and each sensory ending fires impulses. Muscle spindles also receive a motor innervation. The large motor neurons that supply extrafusal muscle fibers are called alpha motor neurons, while the smaller ones sup- plying the contractile portions of intrafusal fibers are called gamma n"
+            }
+          },
+          {
+            "score": 0.2539202868938446,
+            "metadata": {
+              "doc_id": "somatosensory.pdf",
+              "chunk": "seconds in duration. Activation of the rapidly adapting Pacinian corpuscles gives a feeling of vibration, while the slowly adapting Ruffini corpuscles respond to the lataral movement or stretching of skin. Nociceptors Nociceptors have free nerve endings. Functionally, skin nociceptors are either high-threshold mechanoreceptors or polymodal receptors. Polymodal receptors respond not From Wikibooks 2 Rapidly adapting Slowly adapting Surface receptor / small receptive field Hair receptor, Meissner’s corpuscle: De- tect an insect or a very fine vibration. Used for recognizing texture. Merkel’s receptor: Used for spa- tial details, e.g. a round surface edge or “an X” in brail. Deep receptor / large receptive field Pacinian corpuscle: “A diffuse vibra- tion” e.g. tapping with a pencil. Ruffini’s corpuscle: “A skin stretch”. Used for joint position in fingers. Table 1 Notice how figure captions and sidenotes are shown in the outside margin (on the left or right, depending on whether the page "
+            }
+          },
+          {
+            "score": 0.2360367476940155,
+            "metadata": {
+              "doc_id": "somatosensory.pdf",
+              "chunk": "This is a sample document to showcase page-based formatting. It contains a chapter from a Wikibook called Sensory Systems. None of the content has been changed in this article, but some content has been removed. Anatomy of the Somatosensory System FROM WIKIBOOKS1 Our somatosensory system consists of sensors in the skin and sensors in our muscles, tendons, and joints. The re- ceptors in the skin, the so called cutaneous receptors, tell us about temperature (thermoreceptors), pressure and sur- face texture (mechano receptors), and pain (nociceptors). The receptors in muscles and joints provide information about muscle length, muscle tension, and joint angles. Cutaneous receptors Sensory information from Meissner corpuscles and rapidly adapting afferents leads to adjustment of grip force when objects are lifted. These afferents respond with a brief burst of action potentials when objects move a small dis- tance during the early stages of lifting. In response to Figure 1: Receptors in the "
+            }
+          }
+        ]
+      }
+    ],
+    "final_answer": "Synthesis failed: name 'get_llm_client' is not defined"
+  },
+  {
+    "id": "365a6d36-ac89-4cfa-9118-2a6b71a0ee0f",
+    "timestamp": "2025-09-16T20:01:11.105158",
+    "query": "what is Mammalian muscle spindle",
+    "decision": {
+      "timestamp": "2025-09-16T20:01:09.418844+00:00",
+      "query": "what is Mammalian muscle spindle",
+      "has_pdf": true,
+      "deterministic_choice": [
+        "pdf_rag"
+      ],
+      "llm_rationale": "```json\n{\n  \"agents\": [\n    \"pdf_rag\"\n  ],\n  \"rationale\": \"The user has uploaded a PDF and is asking a specific question that is likely to be answered within the document, making PDF RAG the most appropriate initial agent.\"\n}\n```",
+      "final_choice": [
+        "pdf_rag"
+      ]
+    },
+    "agents_called": [
+      {
+        "agent": "pdf_rag",
+        "results": [
+          {
+            "score": 0.483350932598114,
+            "metadata": {
+              "doc_id": "somatosensory.pdf",
+              "chunk": "Muscle length Force feedback Length & velocity feedback Force (Golgi tendon organ) Spindles Gamma bias Length (secondary muscle-spindel afferents) Length error (primary muscle-spindel afferents) Velocity (primary muscle-spindel afferents) Muscle Inter- neurons Figure 3: Feedback loops for proprioceptive signals for the perception and control of limb move- ments. Arrows indicate excitatory connections; filled circles inhibitory connections. For more examples of how to use HTML and CSS for paper-based publishing, see css4.pub. few myofilaments and is non-contractile, but it does have one or more sensory endings applied to it. When the mus- cle is stretched, the central part of the intrafusal fiber is stretched and each sensory ending fires impulses. Muscle spindles also receive a motor innervation. The large motor neurons that supply extrafusal muscle fibers are called alpha motor neurons, while the smaller ones sup- plying the contractile portions of intrafusal fibers are called gamma n"
+            }
+          },
+          {
+            "score": 0.2539202868938446,
+            "metadata": {
+              "doc_id": "somatosensory.pdf",
+              "chunk": "seconds in duration. Activation of the rapidly adapting Pacinian corpuscles gives a feeling of vibration, while the slowly adapting Ruffini corpuscles respond to the lataral movement or stretching of skin. Nociceptors Nociceptors have free nerve endings. Functionally, skin nociceptors are either high-threshold mechanoreceptors or polymodal receptors. Polymodal receptors respond not From Wikibooks 2 Rapidly adapting Slowly adapting Surface receptor / small receptive field Hair receptor, Meissner’s corpuscle: De- tect an insect or a very fine vibration. Used for recognizing texture. Merkel’s receptor: Used for spa- tial details, e.g. a round surface edge or “an X” in brail. Deep receptor / large receptive field Pacinian corpuscle: “A diffuse vibra- tion” e.g. tapping with a pencil. Ruffini’s corpuscle: “A skin stretch”. Used for joint position in fingers. Table 1 Notice how figure captions and sidenotes are shown in the outside margin (on the left or right, depending on whether the page "
+            }
+          },
+          {
+            "score": 0.2360367476940155,
+            "metadata": {
+              "doc_id": "somatosensory.pdf",
+              "chunk": "This is a sample document to showcase page-based formatting. It contains a chapter from a Wikibook called Sensory Systems. None of the content has been changed in this article, but some content has been removed. Anatomy of the Somatosensory System FROM WIKIBOOKS1 Our somatosensory system consists of sensors in the skin and sensors in our muscles, tendons, and joints. The re- ceptors in the skin, the so called cutaneous receptors, tell us about temperature (thermoreceptors), pressure and sur- face texture (mechano receptors), and pain (nociceptors). The receptors in muscles and joints provide information about muscle length, muscle tension, and joint angles. Cutaneous receptors Sensory information from Meissner corpuscles and rapidly adapting afferents leads to adjustment of grip force when objects are lifted. These afferents respond with a brief burst of action potentials when objects move a small dis- tance during the early stages of lifting. In response to Figure 1: Receptors in the "
+            }
+          }
+        ]
+      }
+    ],
+    "final_answer": "A mammalian muscle spindle is a sensory receptor found within muscles that provides feedback on muscle length and velocity. It consists of specialized intrafusal muscle fibers that are non-contractile in their central part but have sensory endings attached to them [pdf_rag].\n\nWhen a muscle is stretched, the central part of the intrafusal fiber is also stretched, causing the sensory endings to fire impulses. Muscle spindles also receive motor innervation from gamma motor neurons, which supply the contractile portions of the intrafusal fibers [pdf_rag].\n\nThese spindles play a crucial role in proprioception, providing information for the perception and control of limb movements [pdf_rag]."
+  },
+  {
+    "id": "5bf0bf2f-2950-40df-a951-2f093e160caa",
+    "timestamp": "2025-09-16T20:34:39.427815",
+    "query": "",
+    "decision": {
+      "timestamp": "2025-09-16T20:34:37.554320+00:00",
+      "query": "",
+      "has_pdf": false,
+      "deterministic_choice": [
+        "web_search"
+      ],
+      "llm_rationale": "```json\n{\n  \"agents\": [\"web_search\"],\n  \"rationale\": \"The user query does not indicate a PDF upload, and initial routing suggests web search, so no other agents are needed.\"\n}\n```",
+      "final_choice": [
+        "web_search"
+      ]
+    },
+    "agents_called": [
+      {
+        "agent": "web_search",
+        "results": {
+          "results": {
+            "error": "400 Client Error: Bad Request for url: https://serpapi.com/search?q=&api_key=ce20838d724dc9619bd20a285094fd64a658dc23d1752a6c55b4f56bfc709a0d&num=5",
+            "results": []
+          }
+        }
+      }
+    ],
+    "final_answer": "An error occurred during the web search query, resulting in a \"400 Client Error: Bad Request\" and no results were returned [web_search]. Therefore, a concise, referenced answer cannot be synthesized at this time."
+  },
+  {
+    "id": "da4d8fd6-d6ba-44ce-8357-0b6f107ed63b",
+    "timestamp": "2025-09-16T20:35:29.258202",
+    "query": "explain Meissner corpuscles",
+    "decision": {
+      "timestamp": "2025-09-16T20:35:26.254813+00:00",
+      "query": "explain Meissner corpuscles",
+      "has_pdf": true,
+      "deterministic_choice": [
+        "pdf_rag"
+      ],
+      "llm_rationale": "```json\n{\n  \"agents\": [\n    \"pdf_rag\"\n  ],\n  \"rationale\": \"The user is asking for an explanation of a scientific term, and a PDF has been uploaded. It is highly likely the answer can be found within the provided PDF.\"\n}\n```",
+      "final_choice": [
+        "pdf_rag"
+      ]
+    },
+    "agents_called": [
+      {
+        "agent": "pdf_rag",
+        "results": [
+          {
+            "score": 0.4391402304172516,
+            "metadata": {
+              "doc_id": "somatosensory.pdf",
+              "chunk": "seconds in duration. Activation of the rapidly adapting Pacinian corpuscles gives a feeling of vibration, while the slowly adapting Ruffini corpuscles respond to the lataral movement or stretching of skin. Nociceptors Nociceptors have free nerve endings. Functionally, skin nociceptors are either high-threshold mechanoreceptors or polymodal receptors. Polymodal receptors respond not From Wikibooks 2 Rapidly adapting Slowly adapting Surface receptor / small receptive field Hair receptor, Meissner’s corpuscle: De- tect an insect or a very fine vibration. Used for recognizing texture. Merkel’s receptor: Used for spa- tial details, e.g. a round surface edge or “an X” in brail. Deep receptor / large receptive field Pacinian corpuscle: “A diffuse vibra- tion” e.g. tapping with a pencil. Ruffini’s corpuscle: “A skin stretch”. Used for joint position in fingers. Table 1 Notice how figure captions and sidenotes are shown in the outside margin (on the left or right, depending on whether the page "
+            }
+          },
+          {
+            "score": 0.4391402304172516,
+            "metadata": {
+              "doc_id": "somatosensory.pdf",
+              "chunk": "seconds in duration. Activation of the rapidly adapting Pacinian corpuscles gives a feeling of vibration, while the slowly adapting Ruffini corpuscles respond to the lataral movement or stretching of skin. Nociceptors Nociceptors have free nerve endings. Functionally, skin nociceptors are either high-threshold mechanoreceptors or polymodal receptors. Polymodal receptors respond not From Wikibooks 2 Rapidly adapting Slowly adapting Surface receptor / small receptive field Hair receptor, Meissner’s corpuscle: De- tect an insect or a very fine vibration. Used for recognizing texture. Merkel’s receptor: Used for spa- tial details, e.g. a round surface edge or “an X” in brail. Deep receptor / large receptive field Pacinian corpuscle: “A diffuse vibra- tion” e.g. tapping with a pencil. Ruffini’s corpuscle: “A skin stretch”. Used for joint position in fingers. Table 1 Notice how figure captions and sidenotes are shown in the outside margin (on the left or right, depending on whether the page "
+            }
+          },
+          {
+            "score": 0.3178364932537079,
+            "metadata": {
+              "doc_id": "somatosensory.pdf",
+              "chunk": "Muscle length Force feedback Length & velocity feedback Force (Golgi tendon organ) Spindles Gamma bias Length (secondary muscle-spindel afferents) Length error (primary muscle-spindel afferents) Velocity (primary muscle-spindel afferents) Muscle Inter- neurons Figure 3: Feedback loops for proprioceptive signals for the perception and control of limb move- ments. Arrows indicate excitatory connections; filled circles inhibitory connections. For more examples of how to use HTML and CSS for paper-based publishing, see css4.pub. few myofilaments and is non-contractile, but it does have one or more sensory endings applied to it. When the mus- cle is stretched, the central part of the intrafusal fiber is stretched and each sensory ending fires impulses. Muscle spindles also receive a motor innervation. The large motor neurons that supply extrafusal muscle fibers are called alpha motor neurons, while the smaller ones sup- plying the contractile portions of intrafusal fibers are called gamma n"
+            }
+          }
+        ]
+      }
+    ],
+    "final_answer": "Meissner's corpuscles are rapidly adapting mechanoreceptors found on the surface of the skin [pdf_rag]. They have small receptive fields and are primarily responsible for detecting light touch, such as the sensation of an insect on the skin, or fine vibrations [pdf_rag]. This makes them crucial for tasks like recognizing texture [pdf_rag]."
+  },
+  {
+    "id": "d8c4a9fe-237c-43b3-92be-734bae6f6653",
+    "timestamp": "2025-09-16T20:47:48.911777",
+    "query": "agentic AI recent papers",
+    "decision": {
+      "timestamp": "2025-09-16T20:47:46.723837+00:00",
+      "query": "agentic AI recent papers",
+      "has_pdf": true,
+      "deterministic_choice": [
+        "arxiv"
+      ],
+      "llm_rationale": "```json\n{\n  \"agents\": [\n    \"pdf_rag\",\n    \"arxiv\",\n    \"web_search\"\n  ],\n  \"rationale\": \"The user is looking for recent papers on 'agentic AI'. Since a PDF is uploaded, 'pdf_rag' is included to check if the document contains relevant information. 'arxiv' is ideal for academic papers, and 'web_search' can broaden the search to include other sources or very recent papers not yet on arxiv.\"\n}\n```",
+      "final_choice": [
+        "arxiv",
+        "pdf_rag",
+        "web_search"
+      ]
+    },
+    "agents_called": [
+      {
+        "agent": "pdf_rag",
+        "results": [
+          {
+            "score": 0.10128901153802872,
+            "metadata": {
+              "doc_id": "somatosensory.pdf",
+              "chunk": "seconds in duration. Activation of the rapidly adapting Pacinian corpuscles gives a feeling of vibration, while the slowly adapting Ruffini corpuscles respond to the lataral movement or stretching of skin. Nociceptors Nociceptors have free nerve endings. Functionally, skin nociceptors are either high-threshold mechanoreceptors or polymodal receptors. Polymodal receptors respond not From Wikibooks 2 Rapidly adapting Slowly adapting Surface receptor / small receptive field Hair receptor, Meissner’s corpuscle: De- tect an insect or a very fine vibration. Used for recognizing texture. Merkel’s receptor: Used for spa- tial details, e.g. a round surface edge or “an X” in brail. Deep receptor / large receptive field Pacinian corpuscle: “A diffuse vibra- tion” e.g. tapping with a pencil. Ruffini’s corpuscle: “A skin stretch”. Used for joint position in fingers. Table 1 Notice how figure captions and sidenotes are shown in the outside margin (on the left or right, depending on whether the page "
+            }
+          },
+          {
+            "score": 0.10128901153802872,
+            "metadata": {
+              "doc_id": "somatosensory.pdf",
+              "chunk": "seconds in duration. Activation of the rapidly adapting Pacinian corpuscles gives a feeling of vibration, while the slowly adapting Ruffini corpuscles respond to the lataral movement or stretching of skin. Nociceptors Nociceptors have free nerve endings. Functionally, skin nociceptors are either high-threshold mechanoreceptors or polymodal receptors. Polymodal receptors respond not From Wikibooks 2 Rapidly adapting Slowly adapting Surface receptor / small receptive field Hair receptor, Meissner’s corpuscle: De- tect an insect or a very fine vibration. Used for recognizing texture. Merkel’s receptor: Used for spa- tial details, e.g. a round surface edge or “an X” in brail. Deep receptor / large receptive field Pacinian corpuscle: “A diffuse vibra- tion” e.g. tapping with a pencil. Ruffini’s corpuscle: “A skin stretch”. Used for joint position in fingers. Table 1 Notice how figure captions and sidenotes are shown in the outside margin (on the left or right, depending on whether the page "
+            }
+          },
+          {
+            "score": 0.10128901153802872,
+            "metadata": {
+              "doc_id": "somatosensory.pdf",
+              "chunk": "seconds in duration. Activation of the rapidly adapting Pacinian corpuscles gives a feeling of vibration, while the slowly adapting Ruffini corpuscles respond to the lataral movement or stretching of skin. Nociceptors Nociceptors have free nerve endings. Functionally, skin nociceptors are either high-threshold mechanoreceptors or polymodal receptors. Polymodal receptors respond not From Wikibooks 2 Rapidly adapting Slowly adapting Surface receptor / small receptive field Hair receptor, Meissner’s corpuscle: De- tect an insect or a very fine vibration. Used for recognizing texture. Merkel’s receptor: Used for spa- tial details, e.g. a round surface edge or “an X” in brail. Deep receptor / large receptive field Pacinian corpuscle: “A diffuse vibra- tion” e.g. tapping with a pencil. Ruffini’s corpuscle: “A skin stretch”. Used for joint position in fingers. Table 1 Notice how figure captions and sidenotes are shown in the outside margin (on the left or right, depending on whether the page "
+            }
+          }
+        ]
+      },
+      {
+        "agent": "web_search",
+        "results": {
+          "results": [
+            {
+              "title": "[2505.10468] AI Agents vs. Agentic AI: A Conceptual ...",
+              "snippet": "This study critically distinguishes between AI Agents and Agentic AI, offering a structured conceptual taxonomy, application mapping, and challenge analysis.",
+              "link": "https://arxiv.org/abs/2505.10468"
+            },
+            {
+              "title": "A collection of AI Agents papers (Updated biweekly)",
+              "snippet": "\"K-Dense Analyst: Towards Fully Automated Scientific Analysis\" [paper] · \"From AI for Science to Agentic Science: A Survey on Autonomous Scientific Discovery\" ...",
+              "link": "https://github.com/masamasa59/ai-agent-papers"
+            },
+            {
+              "title": "4 new studies about agentic AI from the MIT Initiative on ...",
+              "snippet": "New research ranges from how AI agents negotiate to how “personality pairing” can optimize human-AI collaboration.",
+              "link": "https://mitsloan.mit.edu/ideas-made-to-matter/4-new-studies-about-agentic-ai-mit-initiative-digital-economy"
+            },
+            {
+              "title": "The role of agentic AI in shaping a smart future",
+              "snippet": "The paper examines how Agentic AI enables autonomous decision-making, automates processes, and enhances efficiency through tools like LangChain, CrewAI ...",
+              "link": "https://www.sciencedirect.com/science/article/pii/S2590005625000268"
+            },
+            {
+              "title": "Small Language Models are the Future of Agentic AI",
+              "snippet": "We discuss the potential barriers for the adoption of SLMs in agentic systems and outline a general LLM-to-SLM agent conversion algorithm. Our ...",
+              "link": "https://arxiv.org/abs/2506.02153"
+            }
+          ]
+        }
+      },
+      {
+        "agent": "arxiv",
+        "results": [
+          {
+            "title": "LazyDrag: Enabling Stable Drag-Based Editing on Multi-Modal Diffusion\n  Transformers via Explicit Correspondence",
+            "summary": "The reliance on implicit point matching via attention has become a core\nbottleneck in drag-based editing, resulting in a fundamental compromise on\nweakened inversion strength and costly test-time optimization (TTO). This\ncompromise severely limits the generative capabilities of diffusion models,\nsuppressing high-fidelity inpainting and text-guided creation. In this paper,\nwe introduce LazyDrag, the first drag-based image editing method for\nMulti-Modal Diffusion Transformers, which directly eliminates the reliance on\nimplicit point matching. In concrete terms, our method generates an explicit\ncorrespondence map from user drag inputs as a reliable reference to boost the\nattention control. This reliable reference opens the potential for a stable\nfull-strength inversion process, which is the first in the drag-based editing\ntask. It obviates the necessity for TTO and unlocks the generative capability\nof models. Therefore, LazyDrag naturally unifies precise geometric control with\ntext guidance, enabling complex edits that were previously out of reach:\nopening the mouth of a dog and inpainting its interior, generating new objects\nlike a ``tennis ball'', or for ambiguous drags, making context-aware changes\nlike moving a hand into a pocket. Additionally, LazyDrag supports multi-round\nworkflows with simultaneous move and scale operations. Evaluated on the\nDragBench, our method outperforms baselines in drag accuracy and perceptual\nquality, as validated by VIEScore and human evaluation. LazyDrag not only\nestablishes new state-of-the-art performance, but also paves a new way to\nediting paradigms.",
+            "link": "http://arxiv.org/abs/2509.12203v1",
+            "authors": [
+              "Zixin Yin",
+              "Xili Dai",
+              "Duomin Wang",
+              "Xianfang Zeng",
+              "Lionel M. Ni",
+              "Gang Yu",
+              "Heung-Yeung Shum"
+            ]
+          },
+          {
+            "title": "OmniWorld: A Multi-Domain and Multi-Modal Dataset for 4D World Modeling",
+            "summary": "The field of 4D world modeling - aiming to jointly capture spatial geometry\nand temporal dynamics - has witnessed remarkable progress in recent years,\ndriven by advances in large-scale generative models and multimodal learning.\nHowever, the development of truly general 4D world models remains fundamentally\nconstrained by the availability of high-quality data. Existing datasets and\nbenchmarks often lack the dynamic complexity, multi-domain diversity, and\nspatial-temporal annotations required to support key tasks such as 4D geometric\nreconstruction, future prediction, and camera-control video generation. To\naddress this gap, we introduce OmniWorld, a large-scale, multi-domain,\nmulti-modal dataset specifically designed for 4D world modeling. OmniWorld\nconsists of a newly collected OmniWorld-Game dataset and several curated public\ndatasets spanning diverse domains. Compared with existing synthetic datasets,\nOmniWorld-Game provides richer modality coverage, larger scale, and more\nrealistic dynamic interactions. Based on this dataset, we establish a\nchallenging benchmark that exposes the limitations of current state-of-the-art\n(SOTA) approaches in modeling complex 4D environments. Moreover, fine-tuning\nexisting SOTA methods on OmniWorld leads to significant performance gains\nacross 4D reconstruction and video generation tasks, strongly validating\nOmniWorld as a powerful resource for training and evaluation. We envision\nOmniWorld as a catalyst for accelerating the development of general-purpose 4D\nworld models, ultimately advancing machines' holistic understanding of the\nphysical world.",
+            "link": "http://arxiv.org/abs/2509.12201v1",
+            "authors": [
+              "Yang Zhou",
+              "Yifan Wang",
+              "Jianjun Zhou",
+              "Wenzheng Chang",
+              "Haoyu Guo",
+              "Zizun Li",
+              "Kaijing Ma",
+              "Xinyue Li",
+              "Yating Wang",
+              "Haoyi Zhu",
+              "Mingyu Liu",
+              "Dingning Liu",
+              "Jiange Yang",
+              "Zhoujie Fu",
+              "Junyi Chen",
+              "Chunhua Shen",
+              "Jiangmiao Pang",
+              "Kaipeng Zhang",
+              "Tong He"
+            ]
+          },
+          {
+            "title": "Embodied Visuomotor Representation",
+            "summary": "Imagine sitting at your desk, looking at objects on it. You do not know their\nexact distances from your eye in meters, but you can immediately reach out and\ntouch them. Instead of an externally defined unit, your sense of distance is\ntied to your action's embodiment. In contrast, conventional robotics relies on\nprecise calibration to external units, with which vision and control processes\ncommunicate. We introduce Embodied Visuomotor Representation, a methodology for\ninferring distance in a unit implied by action. With it a robot without\nknowledge of its size, environmental scale, or strength can quickly learn to\ntouch and clear obstacles within seconds of operation. Likewise, in simulation,\nan agent without knowledge of its mass or strength can successfully jump across\na gap of unknown size after a few test oscillations. These behaviors mirror\nnatural strategies observed in bees and gerbils, which also lack calibration in\nan external unit.",
+            "link": "http://arxiv.org/abs/2410.00287v3",
+            "authors": [
+              "Levi Burner",
+              "Cornelia Fermüller",
+              "Yiannis Aloimonos"
+            ]
+          }
+        ]
+      }
+    ],
+    "final_answer": "Recent research on \"agentic AI\" explores several key areas, including conceptual distinctions, application mapping, challenge analysis [web_search], and the role of agentic AI in shaping a smart future through autonomous decision-making and process automation [web_search].\n\nHere are some recent papers and research directions:\n\n*   **Conceptual Frameworks:** A recent study critically distinguishes between \"AI Agents\" and \"Agentic AI,\" proposing a structured conceptual taxonomy, application mapping, and challenge analysis [web_search].\n*   **Applications and Tools:** Agentic AI is being examined for its ability to enable autonomous decision-making, automate processes, and enhance efficiency, often leveraging tools like LangChain and CrewAI [web_search].\n*   **Scientific Discovery:** Papers like \"K-Dense Analyst: Towards Fully Automated Scientific Analysis\" and \"From AI for Science to Agentic Science: A Survey on Autonomous Scientific Discovery\" highlight the growing interest in agentic AI for scientific research [web_search].\n*   **Human-AI Collaboration:** Research from the MIT Initiative on Digital Economy investigates how AI agents negotiate and how \"personality pairing\" can optimize human-AI collaboration [web_search].\n*   **Small Language Models (SLMs):** There's a discussion around the future of agentic AI potentially being driven by Small Language Models (SLMs), with proposals for LLM-to-SLM agent conversion algorithms [web_search].\n*   **Embodied Visuomotor Representation:** While not explicitly \"agentic AI,\" the concept of \"Embodied Visuomotor Representation\" explores how robots can learn distance through action rather than external units, mirroring natural strategies in animals and enabling agents to learn quickly without prior knowledge of their physical parameters [arxiv]. This aligns with the idea of autonomous, adaptive agents.\n\nIt's important to note that the provided `pdf_rag` data did not contain information relevant to \"agentic AI\" and instead focused on somatosensory receptors."
+  }
+]
